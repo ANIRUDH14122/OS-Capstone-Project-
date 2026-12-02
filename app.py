@@ -1070,7 +1070,7 @@ def render_app() -> None:
         '<span class="top-title">OS Resource Studio</span>'
         '</div>'
         '<div class="top-sub" style="text-align:right; color:var(--muted);">'
-        'Name: Divesh Kinha &nbsp;·&nbsp; Roll No: 2401010077 &nbsp;·&nbsp; B.Tech CSE Core'
+        'Name: Deepanshu , Anirudh Anthwal , Pawan &nbsp;·&nbsp; Roll No: 2401010133 , 2401010064 , 2401010153 &nbsp;·&nbsp; B.Tech CSE Core'
         '</div>'
         '</div>',
         unsafe_allow_html=True,
